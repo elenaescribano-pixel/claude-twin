@@ -1,5 +1,7 @@
 <div align="center">
 
+  <img src="assets/banner.svg" alt="claude-twin banner" width="100%" />
+
 # 👯 claude-twin
 
 **Two Claude accounts, signed in at the same time, on one Mac.**
@@ -11,6 +13,7 @@ with its own name, icon colour, sign-in, history and folder access.
 ![macOS](https://img.shields.io/badge/macOS-13%2B-black?logo=apple)
 ![Bash](https://img.shields.io/badge/bash-3.2%2B-4EAA25?logo=gnubash&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![made for: macOS](https://img.shields.io/badge/made%20for-macOS-F97316?style=flat&labelColor=FFF3E6&color=F97316)
 
 **English** · [Español](README.es.md)
 

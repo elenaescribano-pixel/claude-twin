@@ -1,5 +1,7 @@
 <div align="center">
 
+  <img src="assets/banner.svg" alt="banner de claude-twin" width="100%" />
+
 # 👯 claude-twin
 
 **Dos cuentas de Claude, con la sesión iniciada a la vez, en un mismo Mac.**
@@ -12,6 +14,7 @@ carpetas.
 ![macOS](https://img.shields.io/badge/macOS-13%2B-black?logo=apple)
 ![Bash](https://img.shields.io/badge/bash-3.2%2B-4EAA25?logo=gnubash&logoColor=white)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+![hecho para: macOS](https://img.shields.io/badge/hecho%20para-macOS-F97316?style=flat&labelColor=FFF3E6&color=F97316)
 
 [English](README.md) · **Español**
 

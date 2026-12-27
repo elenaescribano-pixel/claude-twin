@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="claude-twin">
+<title>claude-twin</title>
+<rect x="1.5" y="1.5" width="1197" height="187" rx="14" fill="#FFFBF5" stroke="#F3E8DC" stroke-width="3"/>
+<circle cx="1060" cy="170" r="120" fill="#FFF3E6"/>
+<circle cx="1150" cy="30" r="70" fill="#FFF0E5"/>
+<rect x="22" y="40" width="8" height="78" rx="4" fill="#F97316"/>
+<text x="50" y="92" font-family="ui-rounded, 'Nunito', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#231F20">claude-twin</text>
+<text x="52" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#6B5E55">Two Claude accounts, side by side, on one Mac</text>
+<circle cx="1060" cy="99" r="40" fill="#F97316"/><circle cx="1060" cy="99" r="31.2" fill="#FB923C"/><line x1="1060" y1="99" x2="1084.0" y2="105.4" stroke="#FFF0E5" stroke-width="2.2" stroke-linecap="round"/><line x1="1060" y1="99" x2="1066.4" y2="123.0" stroke="#FFF0E5" stroke-width="2.2" stroke-linecap="round"/><line x1="1060" y1="99" x2="1042.5" y2="116.5" stroke="#FFF0E5" stroke-width="2.2" stroke-linecap="round"/><line x1="1060" y1="99" x2="1036.0" y2="92.6" stroke="#FFF0E5" stroke-width="2.2" stroke-linecap="round"/><line x1="1060" y1="99" x2="1053.6" y2="75.0" stroke="#FFF0E5" stroke-width="2.2" stroke-linecap="round"/><line x1="1060" y1="99" x2="1077.5" y2="81.5" stroke="#FFF0E5" stroke-width="2.2" stroke-linecap="round"/><circle cx="1060" cy="99" r="4.8" fill="#FFF0E5"/><path d="M1068.0 57.0 q22.0 -22.0 42.0 -10.0 q-20.0 20.0 -42.0 10.0 Z" fill="#86A873"/>
+<path d="M968 35 C972.48 46.519999999999996 972.48 46.519999999999996 984 51 C972.48 55.480000000000004 972.48 55.480000000000004 968 67 C963.52 55.480000000000004 963.52 55.480000000000004 952 51 C963.52 46.519999999999996 963.52 46.519999999999996 968 35 Z" fill="#F97316"/>
+<path d="M1138 139 C1141.36 147.64 1141.36 147.64 1150 151 C1141.36 154.36 1141.36 154.36 1138 163 C1134.64 154.36 1134.64 154.36 1126 151 C1134.64 147.64 1134.64 147.64 1138 139 Z" fill="#FDBA74"/>
+<path d="M1130 29 C1132.24 34.76 1132.24 34.76 1138 37 C1132.24 39.24 1132.24 39.24 1130 45 C1127.76 39.24 1127.76 39.24 1122 37 C1127.76 34.76 1127.76 34.76 1130 29 Z" fill="#F97316"/>
+<circle cx="990" cy="157" r="5" fill="#FDBA74"/>
+<circle cx="956" cy="129" r="3.5" fill="#F97316"/>
+<circle cx="1164" cy="91" r="4" fill="#FDBA74"/>
+</svg>
